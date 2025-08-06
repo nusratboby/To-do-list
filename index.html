@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>To-Do List</h1>
+
+    <button class="add-btn" onclick="addTask()">+ Add Task</button>
+
+    <table id="todo-table">
+      <thead>
+        <tr>
+          <th>Priority</th>
+          <th>Finish By</th>
+          <th>To Do</th>
+          <th>In Progress</th>
+          <th>Date</th>
+          <th>Done</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <!-- Priority: Dropdown -->
+          <td>
+            <select>
+              <option value="">Select</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+            </select>
+          </td>
+
+          <!-- Finish By: Text Input -->
+          <td><input type="text" placeholder="Status"></td>
+
+          <!-- To Do -->
+          <td><input type="text" placeholder="Task details"></td>
+
+          <!-- In Progress: Text Input -->
+          <td><input type="text" placeholder="Status..."></td>
+
+          <!-- Date: Date Picker -->
+          <td><input type="date"></td>
+
+          <!-- Done: Checkbox -->
+          <td><input type="checkbox"></td>
+
+          <!-- Delete Button -->
+          <td><button class="delete-btn" onclick="deleteTask(this)">🗑</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="notes">
+      <label><strong>Notes:</strong></label>
+      <textarea placeholder="Write any notes here..."></textarea>
+       <div class="save-btn">
+    <button class="save-task-btn" onclick="saveTasks()">Save</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
